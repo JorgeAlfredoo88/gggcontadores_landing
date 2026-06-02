@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiencia Profesional | Guillermo González Garza y Asociados</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="img/gggg.png">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.7s cubic-bezier(0.21, 1.02, 0.43, 1.01);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+
+    <div class="bg-emerald-600 text-white text-xs sm:text-sm py-2 px-4 shadow-sm">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-4">
+                <a href="tel:8183714900" class="hover:text-emerald-100 transition-colors"><i class="fa-solid fa-phone mr-1.5"></i> (81) 8371-4900</a>
+                <a href="mailto:ggonzalez@gggcontadores.com" class="hover:text-emerald-100 transition-colors"><i class="fa-solid fa-envelope mr-1.5"></i> ggonzalez@gggcontadores.com</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="bg-white/90 backdrop-blur-md sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3 group transition-opacity hover:opacity-90">
+                <!-- Contenedor para el nuevo Logo en Imagen -->
+                <div class="w-12 h-12 rounded-xl flex items-center justify-center p-1 bg-white border border-slate-100 shadow-md shadow-slate-200/50 group-hover:scale-105 transition-transform overflow-hidden shrink-0">
+                    <img src="img/gggg.png" 
+                        alt="Logo GGG" 
+                        class="max-w-full max-h-full object-contain block">
+                </div>
+                
+                <!-- Textos Corporativos -->
+                <div>
+                    <h1 class="text-sm font-bold text-slate-900 leading-tight tracking-tight uppercase group-hover:text-blue-600 transition-colors">
+                        Guillermo González Garza y Asociados SC
+                    </h1>
+                    <p class="text-xs text-slate-500 font-medium">
+                        Contadores públicos y consultores patrimoniales
+                    </p>
+                </div>
+            </a>
+
+            <nav class="hidden lg:flex items-center gap-8">
+                <a href="index.html#inicio" class="text-slate-600 hover:text-blue-600 transition-colors font-medium text-sm tracking-wide">Inicio</a>
+                <a href="nosotros.html" class="text-slate-600 hover:text-blue-600 transition-colors font-medium text-sm tracking-wide">Quiénes Somos</a>
+                <a href="servicios.html" class="text-slate-600 hover:text-blue-600 transition-colors font-medium text-sm tracking-wide">Servicios</a>
+                <a href="#" class="text-blue-600 font-semibold border-b-2 border-blue-600 pb-1 text-sm tracking-wide">Experiencia</a>
+                <a href="contacto.html" class="bg-blue-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold shadow-md shadow-blue-500/20 hover:bg-blue-700 transition-all">Contacto</a>
+            </nav>
+
+            <button id="menu-btn" class="lg:hidden p-2 text-slate-600 hover:text-slate-900 focus:outline-none">
+                <i class="fa-solid fa-bars text-2xl" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 py-6 space-y-4 shadow-xl absolute w-full left-0">
+            <a href="index.html#inicio" class="block text-slate-600 hover:text-blue-600 font-medium text-lg py-1">Inicio</a>
+            <a href="nosotros.html" class="block text-slate-600 hover:text-blue-600 font-medium text-lg py-1">Quiénes Somos</a>
+            <a href="servicios.html" class="block text-slate-600 hover:text-blue-600 font-medium text-lg py-1">Servicios</a>
+            <a href="#" class="block text-blue-600 font-semibold text-lg py-1">Experiencia</a>
+            <a href="contacto.html" class="block bg-blue-600 text-white text-center px-4 py-3 rounded-xl font-semibold">Contacto</a>
+        </div>
+    </header>
+
+    <section class="relative py-40 bg-slate-900 overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-40 bg-cover bg-center scale-105 transition-opacity duration-500" style="background-image: url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=1920');"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-slate-950/40 to-slate-950/80 z-10"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center z-20 space-y-2">
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">Experiencia</h2>
+            <!-- <p class="text-blue-400 text-sm sm:text-base font-medium tracking-widest uppercase">Más de dos décadas de ejercicio profesional y cobertura corporativa</p> -->
+        </div>
+    </section>
+
+    <section class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+            
+            <div class="max-w-7xl bg-white border border-slate-200 p-6 sm:p-8 rounded-2xl shadow-sm reveal">
+                <p class="text-slate-700 leading-relaxed font-light text-base sm:text-lg">
+                    La actividad desarrollada por los socios y el personal de la firma, durante más de dos décadas de ejercicio profesional, ha permitido adquirir y compartir experiencias en las ramas de la actividad económica en donde el despacho ha prestado servicios profesionales, entre las que destacan las siguientes:
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                
+                <div class="block lg:hidden w-full reveal">
+                    <label for="mobile-tab-select" class="block text-xs font-bold uppercase text-slate-400 tracking-wider mb-2">Seleccionar Sector Comercial:</label>
+                    <div class="relative">
+                        <select id="mobile-tab-select" onchange="switchMobileTab(this.value)" class="w-full p-4 bg-white border border-slate-300 text-slate-900 font-medium rounded-xl shadow-sm focus:outline-none focus:border-blue-500 appearance-none pr-10">
+                            <option value="comercio">Comercio</option>
+                            <option value="industria">Industria</option>
+                            <option value="servicios">Servicios</option>
+                            <option value="agropecuaria">Actividad Agropecuaria / Agroindustrias</option>
+                            <option value="publico">Sector Público</option>
+                        </select>
+                        <div class="absolute inset-y-0 right-0 flex items-center pr-4 pointer-events-none text-slate-500">
+                            <i class="fa-solid fa-chevron-down text-sm"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hidden lg:block lg:col-span-4 space-y-2 sticky top-28 z-30 reveal">
+                    <button onclick="switchTab(event, 'comercio')" class="tab-btn w-full flex items-center justify-between p-4 bg-white text-slate-900 font-semibold rounded-xl border border-slate-200 shadow-sm hover:border-blue-500 transition-all text-left group border-l-4 border-l-blue-600 bg-slate-100">
+                        <span class="flex items-center gap-3"><i class="fa-solid fa-shop text-blue-600 group-hover:scale-110 transition-transform"></i> Comercio</span>
+                        <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                    </button>
+                    <button onclick="switchTab(event, 'industria')" class="tab-btn w-full flex items-center justify-between p-4 bg-white text-slate-700 font-medium rounded-xl border border-slate-200/60 shadow-sm hover:border-blue-500 transition-all text-left group border-l-4 border-l-transparent">
+                        <span class="flex items-center gap-3"><i class="fa-solid fa-industry text-slate-400 group-hover:text-blue-600 transition-colors"></i> Industria</span>
+                        <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                    </button>
+                    <button onclick="switchTab(event, 'servicios')" class="tab-btn w-full flex items-center justify-between p-4 bg-white text-slate-700 font-medium rounded-xl border border-slate-200/60 shadow-sm hover:border-blue-500 transition-all text-left group border-l-4 border-l-transparent">
+                        <span class="flex items-center gap-3"><i class="fa-solid fa-briefcase text-slate-400 group-hover:text-blue-600 transition-colors"></i> Servicios</span>
+                        <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                    </button>
+                    <button onclick="switchTab(event, 'agropecuaria')" class="tab-btn w-full flex items-center justify-between p-4 bg-white text-slate-700 font-medium rounded-xl border border-slate-200/60 shadow-sm hover:border-blue-500 transition-all text-left group border-l-4 border-l-transparent">
+                        <span class="flex items-center gap-3"><i class="fa-solid fa-wheat-awn text-slate-400 group-hover:text-blue-600 transition-colors"></i> Actividad Agropecuaria – Agroindustrias</span>
+                        <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                    </button>
+                    <button onclick="switchTab(event, 'publico')" class="tab-btn w-full flex items-center justify-between p-4 bg-white text-slate-700 font-medium rounded-xl border border-slate-200/60 shadow-sm hover:border-blue-500 transition-all text-left group border-l-4 border-l-transparent">
+                        <span class="flex items-center gap-3"><i class="fa-solid fa-landmark text-slate-400 group-hover:text-blue-600 transition-colors"></i> Sector Público</span>
+                        <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                    </button>
+                </div>
+
+                <div class="lg:col-span-8 bg-white border border-slate-200/80 rounded-3xl p-6 sm:p-10 shadow-sm min-h-[420px] reveal">
+                    
+                    <div id="comercio" class="tab-content space-y-6">
+                        <div class="space-y-2">
+                            <h3 class="text-2xl font-bold text-slate-900">Comercio</h3>
+                            <p class="text-sm text-slate-500 leading-relaxed font-light">
+                                Compraventa de bienes raíces, desarrollos inmobiliarios, comercio al mayoreo y al menudeo, exportaciones e importaciones, distribución de automóviles, refacciones y talleres de servicio, mercado ferretero, desarrollos turísticos, distribución de acero y centro de servicio y ramo fotográfico, entre otros.
+                            </p>
+                        </div>
+                        <div class="h-px bg-slate-100"></div>                    
+                    </div>
+
+                    <div id="industria" class="tab-content hidden space-y-6">
+                        <div class="space-y-2">
+                            <h3 class="text-2xl font-bold text-slate-900">Industria</h3>
+                            <p class="text-sm text-slate-500 leading-relaxed font-light" style="text-align: justify;">
+                                Fabricación de maquinaria-herramienta, calzado, válvulas, conexiones, tubería y alambre, muebles y enseres, productos alimenticios, productos químicos, aceites y lubricantes, imprentas, litográficas y editoriales, construcción de carreteras, edificios y viviendas; materiales para la construcción; fundidores y laminadores; areneras, trituradoras y yeseras; ramo textil y de la confección; producciones cinematográficas y publicitarias.
+                            </p>
+                        </div>
+                        <div class="h-px bg-slate-100"></div>
+                    </div>
+
+                    <div id="servicios" class="tab-content hidden space-y-6">
+                        <div class="space-y-2">
+                            <h3 class="text-2xl font-bold text-slate-900">Servicios</h3>
+                            <p class="text-sm text-slate-500 leading-relaxed font-light" style="text-align: justify;">
+                                Instituciones de crédito y organizaciones auxiliares, hospitales y servicios médicos, diseñadores industriales, agencias de viajes, agencias de publicidad, transportistas, hoteles y restaurantes y arrendamiento de bienes inmuebles.
+                            </p>
+                        </div>
+                        <div class="h-px bg-slate-100"></div>
+                        
+                    </div>
+
+                    <div id="agropecuaria" class="tab-content hidden space-y-6">
+                        <div class="space-y-2">
+                            <h3 class="text-2xl font-bold text-slate-900">Actividad Agropecuaria - Agroindustrias</h3>
+                            <p class="text-sm text-slate-500 leading-relaxed font-light" style="text-align: justify;">
+                                Explotación de bosques y productos de madera, compra-venta de granos, semillas y fertilizantes, ganadería. Sector público: Sector público: Instituciones hospitalarias, instituciones de servicios sociales, tiendas de autoservicio, fideicomisos, entidades paraestatales, órganos desconcentrados e instituciones de educación superior.
+                            </p>
+                        </div>
+                        <div class="h-px bg-slate-100"></div>
+                    </div>
+
+                    <div id="publico" class="tab-content hidden space-y-6">
+                        <div class="space-y-2">
+                            <h3 class="text-2xl font-bold text-slate-900">Sector Público</h3>
+                            <p class="text-sm text-slate-500 leading-relaxed font-light">
+                                Instituciones hospitalarias, instituciones de servicios sociales, tiendas de autoservicio, fideicomisos, entidades paraestatales, órganos desconcentrados e instituciones de educación superior.
+                            </p>
+                        </div>
+                        <div class="h-px bg-slate-100"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-400 py-16 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-10 items-start">
+            <div class="space-y-4">
+                <h5 class="text-white font-bold text-sm tracking-wider uppercase">Acerca de GGG Contadores Públicos</h5>
+                <p class="text-sm font-light leading-relaxed text-slate-400">
+                    Guillermo González Garza y Asociados SC es una firma de Contadores Públicos y Consultores Patrimoniales orientada a brindar certeza jurídica y fiscal.
+                </p>
+            </div>
+            <div class="space-y-4">
+                <h5 class="text-white font-bold text-sm tracking-wider uppercase">Información de Contacto</h5>
+                <p class="text-sm font-light leading-relaxed">
+                    <i class="fa-solid fa-location-dot mr-2 text-emerald-500"></i> Damian Carmona # 107, Colonia Leones<br>
+                    <span class="pl-5">64390 Monterrey, Nuevo León, México</span><br><br>
+                    
+                    <i class="fa-solid fa-location-dot mr-2 text-emerald-500"></i> Calle Hidalgo No. 813 Ote<br>
+                    <span class="pl-5">62480, Cadereyta Jiménez, Nuevo León, México</span>
+                </p>
+                <p class="text-sm font-light">
+                    <i class="fa-solid fa-phone mr-2 text-emerald-500"></i> Teléfono: +52 (81) 8371-4900
+                </p>
+                
+                <p class="text-sm font-light">
+                    <a href="mailto:ggonzalez@gggcontadores.com" target="_blank"><i class="fa-solid fa-envelope mr-2 text-emerald-500"></i> ggonzalez@gggcontadores.com</a>
+                </p>
+                
+            </div>
+            <div class="space-y-4">
+                <h5 class="text-white font-bold text-sm tracking-wider uppercase">Socio Activo del IMCP</h5>
+                
+                <a href="https://imcp.org.mx/" target="_blank" class="flex items-center gap-4 bg-slate-900/60 p-4 border border-slate-800/80 rounded-xl hover:border-slate-700 hover:bg-slate-900 transition-all group">
+                    
+                    <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center p-1.5 shrink-0 group-hover:scale-105 transition-transform overflow-hidden">
+                        <img src="img/imcp.jpg" alt="Logo IMCP" class="max-w-full max-h-full object-contain">
+                    </div>
+                    
+                    <div>
+                        <h6 class="text-sm font-semibold text-white group-hover:text-blue-400 transition-colors">Socio Activo del IMCP</h6>
+                        <p class="text-xs text-slate-500 font-light">Instituto Mexicano de Contadores Públicos</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- MENÚ HAMBURGER ---
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            menuIcon.className = mobileMenu.classList.contains('hidden') ? 'fa-solid fa-bars text-2xl' : 'fa-solid fa-xmark text-2xl';
+        });
+
+        // --- SISTEMA DE PESTAÑAS (ESCRITORIO) ---
+        function switchTab(event, tabId) {
+            // Ocultar todos los bloques
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.add('hidden'));
+            
+            // Mostrar el bloque elegido
+            document.getElementById(tabId).classList.remove('hidden');
+            
+            // Limpiar clases activas en los botones de escritorio
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('text-slate-900', 'font-semibold', 'border-l-blue-600', 'bg-slate-100');
+                btn.classList.add('text-slate-700', 'font-medium', 'border-l-transparent');
+                
+                const icon = btn.querySelector('i');
+                if(icon) icon.className = icon.className.replace('text-blue-600', 'text-slate-400');
+            });
+            
+            // Activar botón actual de escritorio
+            const currentBtn = event.currentTarget;
+            currentBtn.classList.remove('text-slate-700', 'font-medium', 'border-l-transparent');
+            currentBtn.classList.add('text-slate-900', 'font-semibold', 'border-l-blue-600', 'bg-slate-100');
+            
+            const activeIcon = currentBtn.querySelector('i');
+            if(activeIcon) activeIcon.className = activeIcon.className.replace('text-slate-400', 'text-blue-600');
+
+            // Sincronizar el selector de móvil por si cambia de tamaño la pantalla
+            document.getElementById('mobile-tab-select').value = tabId;
+        }
+
+        // --- SISTEMA DE PESTAÑAS (DROPDOWN EN MÓVIL) ---
+        function switchMobileTab(tabId) {
+            // Ocultar todos los bloques
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.add('hidden'));
+            
+            // Mostrar bloque seleccionado
+            document.getElementById(tabId).classList.remove('hidden');
+
+            // Sincronizar los botones laterales de escritorio por si pasa a versión desktop
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('text-slate-900', 'font-semibold', 'border-l-blue-600', 'bg-slate-100');
+                btn.classList.add('text-slate-700', 'font-medium', 'border-l-transparent');
+                const icon = btn.querySelector('i');
+                if(icon) icon.className = icon.className.replace('text-blue-600', 'text-slate-400');
+            });
+
+            // Encontrar el botón de escritorio correspondiente y marcarlo activo en background
+            const matchingBtn = Array.from(document.querySelectorAll('.tab-btn')).find(btn => btn.getAttribute('onclick').includes(tabId));
+            if(matchingBtn) {
+                matchingBtn.classList.remove('text-slate-700', 'font-medium', 'border-l-transparent');
+                matchingBtn.classList.add('text-slate-900', 'font-semibold', 'border-l-blue-600', 'bg-slate-100');
+                const activeIcon = matchingBtn.querySelector('i');
+                if(activeIcon) activeIcon.className = activeIcon.className.replace('text-slate-400', 'text-blue-600');
+            }
+        }
+
+        // --- INTERSECTION OBSERVER FOR REVEAL ANIMATIONS ---
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        revealElements.forEach(el => revealObserver.observe(el));
+    </script>
+</body>
+</html>

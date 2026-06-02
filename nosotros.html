@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiénes Somos | Guillermo González Garza y Asociados</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="img/gggg.png">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        /* Estilos iniciales para las animaciones de scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.21, 1.02, 0.43, 1.01);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+
+    <div class="bg-emerald-600 text-white text-xs sm:text-sm py-2 px-4 shadow-sm">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-4">
+                <a href="tel:8183714900" class="hover:text-emerald-100 transition-colors"><i class="fa-solid fa-phone mr-1.5"></i> (81) 8371-4900</a>
+                <a href="mailto:ggonzalez@gggcontadores.com" class="hover:text-emerald-100 transition-colors"><i class="fa-solid fa-envelope mr-1.5"></i> ggonzalez@gggcontadores.com</a>
+            </div>
+            <!-- <span class="hidden md:inline-block font-medium text-emerald-100">Contadores Públicos y Consultores Patrimoniales</span> -->
+        </div>
+    </div>
+
+    <header class="bg-white/90 backdrop-blur-md sticky top-0 z-50 shadow-sm transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3 group transition-opacity hover:opacity-90">
+                <!-- Contenedor para el nuevo Logo en Imagen -->
+                <div class="w-12 h-12 rounded-xl flex items-center justify-center p-1 bg-white border border-slate-100 shadow-md shadow-slate-200/50 group-hover:scale-105 transition-transform overflow-hidden shrink-0">
+                    <img src="img/gggg.png" 
+                        alt="Logo GGG" 
+                        class="max-w-full max-h-full object-contain block">
+                </div>
+                
+                <!-- Textos Corporativos -->
+                <div>
+                    <h1 class="text-sm font-bold text-slate-900 leading-tight tracking-tight uppercase group-hover:text-blue-600 transition-colors">
+                        Guillermo González Garza y Asociados SC
+                    </h1>
+                    <p class="text-xs text-slate-500 font-medium">
+                        Contadores públicos y consultores patrimoniales
+                    </p>
+                </div>
+            </a>
+
+            <nav class="hidden lg:flex items-center gap-8">
+                <a href="index.html#inicio" class="text-slate-600 hover:text-blue-600 transition-colors font-medium text-sm tracking-wide">Inicio</a>
+                <a href="#" class="text-blue-600 font-semibold border-b-2 border-blue-600 pb-1 text-sm tracking-wide">Quiénes Somos</a>
+                <a href="servicios.html" class="text-slate-600 hover:text-blue-600 transition-colors font-medium text-sm tracking-wide">Servicios</a>
+                <a href="experiencia.html" class="text-slate-600 hover:text-blue-600 transition-colors font-medium text-sm tracking-wide">Experiencia</a>
+                <a href="contacto.html" class="bg-blue-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold shadow-md shadow-blue-500/20 hover:bg-blue-700 transition-all">Contacto</a>
+            </nav>
+
+            <button id="menu-btn" class="lg:hidden p-2 text-slate-600 hover:text-slate-900 focus:outline-none" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars text-2xl" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 py-6 space-y-4 shadow-xl absolute w-full left-0 transition-all duration-300">
+            <a href="index.html#inicio" class="block text-slate-600 hover:text-blue-600 font-medium text-lg py-1">Inicio</a>
+            <a href="#" class="block text-blue-600 font-semibold text-lg py-1">Quiénes Somos</a>
+            <a href="servicios.html" class="block text-slate-600 hover:text-blue-600 font-medium text-lg py-1">Servicios</a>
+            <a href="experiencia.html" class="block text-slate-600 hover:text-blue-600 font-medium text-lg py-1">Experiencia</a>
+            <a href="contacto.html" class="block bg-blue-600 text-white text-center px-4 py-3 rounded-xl font-semibold shadow-md">Contacto</a>
+        </div>
+    </header>
+
+    <section class="relative py-40 bg-slate-900 overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-40 bg-cover bg-center scale-105 transition-opacity duration-500" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=1920');"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-slate-950/40 to-slate-950/80 z-10"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center z-20 space-y-2">
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">Quiénes Somos</h2>
+            <!-- <p class="text-blue-400 text-sm sm:text-base font-medium tracking-widest uppercase">Conozca nuestra trayectoria, cobertura y valores institucionales</p> -->
+        </div>
+    </section>
+
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                
+                <div class="lg:col-span-5 space-y-6 reveal">
+                    <div class="bg-gradient-to-br from-blue-700 to-indigo-900 text-white p-8 rounded-3xl shadow-xl space-y-6 relative overflow-hidden">
+                        <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-white/5 rounded-full blur-2xl"></div>
+                        
+                        <div class="space-y-2">
+                            <!-- <span class="text-blue-200 text-xs font-semibold tracking-wider uppercase">Fundada el 1 de Septiembre de 1991</span> -->
+                            <h4 class="text-2xl font-bold">Fundada el 1 de Septiembre de 1991</h4>
+                        </div>
+                        
+                        <p class="text-blue-100/90 font-light text-sm leading-relaxed" style="text-align: justify;">
+                             Integramos a un grupo de Contadores Públicos de diferentes especialidades y a profesionales de diversas disciplinas, que dedicaran sus esfuerzos a prestar servicios integrales inherentes al ejercicio de la Contaduría Pública y a la Consultoría de Negocios.    
+                        </p>
+
+                        <div class="pt-4 border-t border-white/10 flex items-center gap-4">
+                            <!-- <div class="text-4xl font-extrabold text-emerald-400">+30</div>
+                            <div class="text-xs uppercase tracking-wide text-blue-200 font-medium">Miembros del equipo<br>impulsados hacia la excelencia</div> -->
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 border border-slate-200/60 p-6 rounded-2xl shadow-sm space-y-3">
+                        <h5 class="text-xs font-bold text-slate-400 uppercase tracking-widest flex items-center gap-2">
+                            <i class="fa-solid fa-earth-americas text-blue-500"></i> Cobertura y Presencia Nacional
+                        </h5>
+                        <p class="text-xs text-slate-600 leading-relaxed font-light">
+                            Prestamos servicios profesionales a empresas establecidas en los estados de:
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 pt-1">
+                            <span class="px-2.5 py-1 bg-white text-slate-700 rounded-md text-xs font-medium border border-slate-200">Nuevo León</span>
+                            <span class="px-2.5 py-1 bg-white text-slate-700 rounded-md text-xs font-medium border border-slate-200">Chihuahua</span>
+                            <span class="px-2.5 py-1 bg-white text-slate-700 rounded-md text-xs font-medium border border-slate-200">Coahuila</span>
+                            <span class="px-2.5 py-1 bg-white text-slate-700 rounded-md text-xs font-medium border border-slate-200">Tamaulipas</span>
+                            <span class="px-2.5 py-1 bg-white text-slate-700 rounded-md text-xs font-medium border border-slate-200">Guanajuato</span>
+                            <span class="px-2.5 py-1 bg-white text-slate-700 rounded-md text-xs font-medium border border-slate-200">Querétaro</span>
+                            <span class="px-2.5 py-1 bg-white text-slate-700 rounded-md text-xs font-medium border border-slate-200">Jalisco</span>
+                            <span class="px-2.5 py-1 bg-white text-slate-700 rounded-md text-xs font-medium border border-slate-200">México</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-8 text-slate-700 font-light reveal">
+                    
+                    <div class="space-y-4">
+                        <p class="text-xl leading-relaxed text-slate-900 font-normal">
+                            El cuerpo directivo cuenta con una gran experiencia acumulada en el ejercicio de la contaduría pública.
+                        </p>
+                        <p class="text-sm leading-relaxed text-slate-600" style="text-align: justify;">
+                            Los Gerentes de Auditoria, de Impuestos y de Proyectos, así como los Supervisores y Encargados de Auditoria, ostentan Licenciaturas en: Contaduría, Administración, Sistemas Computacionales Administrativos e Ingeniería y poseen una amplia experiencia en cada una de sus diferentes especialidades.
+                        </p>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-6 pt-6 border-t border-slate-200">
+                        <div class="flex gap-3">
+                            <div class="shrink-0 w-8 h-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center text-sm">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <div class="space-y-1">
+                                <h5 class="text-sm font-bold text-slate-900">Personal Técnico</h5>
+                                <p class="text-xs text-slate-500 leading-relaxed" style="text-align: justify;">
+                                    El personal técnico de apoyo, está formado por Auditores Senior y Junior, Pasantes y estudiantes de las Licenciaturas en Contaduría y en Administración. El personal técnico-profesional de la firma, está integrado por más de treinta miembros a quienes se les impulsa a la excelencia en el servicio, basada en una preparación permanente y en el arraigo de una actitud con enfoque a la satisfacción de nuestros clientes.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-3">
+                            <div class="shrink-0 w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center text-sm">
+                                <i class="fa-solid fa-handshake"></i>
+                            </div>
+                            <div class="space-y-1">
+                                <h5 class="text-sm font-bold text-slate-900">Políticas</h5>
+                                <p class="text-xs text-slate-500 leading-relaxed" style="text-align: justify;">
+                                    De acuerdo a las políticas establecidas y considerando que el buen éxito de un despacho depende de la calidad profesional y humana de sus integrantes, todo el personal técnico-profesional esta sujeto a un programa de capacitación y actualización constante en cada una de sus áreas de actuación, que supera los requerimientos de educación continua, exigidos por los cuerpos colegiados correspondientes.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-3">
+                            <div class="shrink-0 w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center text-sm">
+                                <i class="fa-solid fa-users-gear"></i>
+                            </div>
+                            <div class="space-y-1">
+                                <h5 class="text-sm font-bold text-slate-900">Servicios Profesionales</h5>
+                                <p class="text-xs text-slate-500 leading-relaxed" style="text-align: justify;">
+                                    Los servicios profesionales que presta la firma son, esencialmente de índole personalizada, por lo que la relación con los clientes se caracteriza por un trato ágil y atento a sus necesidades específicas. Como resultado de esta actitud, las labores que desarrolla el personal de la firma, promueven el acercamiento con los niveles directivos de las empresas a las que se prestan servicios y de esta manera, los trabajos que se realizan, tienen un enfoque preventivo más que correctivo, lo cual se traduce en el mejoramiento de la operación de las organizaciones.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-3">
+                            <div class="shrink-0 w-8 h-8 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center text-sm">
+                                <i class="fa-solid fa-chart-line"></i>
+                            </div>
+                            <div class="space-y-1">
+                                <h5 class="text-sm font-bold text-slate-900">Servicios Integrales</h5>
+                                <p class="text-xs text-slate-500 leading-relaxed" style="text-align: justify;">
+                                    Lo anterior ha propiciado la contratación de servicios integrales que comprenden: la Consultoría, la Supervisión, y la Auditoria, lo cual garantiza que la relación profesional se mantenga durante todo el año y no solamente al cierre del ejercicio. Esta estrategia ha permitido conocer oportunamente la evolución de las empresas por parte del personal profesional de la firma y en su caso, la implantación de medidas orientadas al incremento de su productividad.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-400 py-16 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-10 items-start">
+            <div class="space-y-4">
+                <h5 class="text-white font-bold text-sm tracking-wider uppercase">Acerca de GGG Contadores Públicos</h5>
+                <p class="text-sm font-light leading-relaxed text-slate-400">
+                    Guillermo González Garza y Asociados SC es una firma de Contadores Públicos y Consultores Patrimoniales orientada a brindar certeza jurídica y fiscal.
+                </p>
+            </div>
+            <div class="space-y-4">
+                <h5 class="text-white font-bold text-sm tracking-wider uppercase">Información de Contacto</h5>
+                <p class="text-sm font-light leading-relaxed">
+                    <i class="fa-solid fa-location-dot mr-2 text-emerald-500"></i> Damian Carmona # 107, Colonia Leones<br>
+                    <span class="pl-5">64390 Monterrey, Nuevo León, México</span><br><br>
+                    
+                    <i class="fa-solid fa-location-dot mr-2 text-emerald-500"></i> Calle Hidalgo No. 813 Ote<br>
+                    <span class="pl-5">62480, Cadereyta Jiménez, Nuevo León, México</span>
+                </p>
+                <p class="text-sm font-light">
+                    <i class="fa-solid fa-phone mr-2 text-emerald-500"></i> Teléfono: +52 (81) 8371-4900
+                </p>
+                
+                <p class="text-sm font-light">
+                    <a href="mailto:ggonzalez@gggcontadores.com" target="_blank"><i class="fa-solid fa-envelope mr-2 text-emerald-500"></i> ggonzalez@gggcontadores.com</a>
+                </p>
+                
+            </div>
+            <div class="space-y-4">
+                <h5 class="text-white font-bold text-sm tracking-wider uppercase">Socio Activo del IMCP</h5>
+                
+                <a href="https://imcp.org.mx/" target="_blank" class="flex items-center gap-4 bg-slate-900/60 p-4 border border-slate-800/80 rounded-xl hover:border-slate-700 hover:bg-slate-900 transition-all group">
+                    
+                    <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center p-1.5 shrink-0 group-hover:scale-105 transition-transform overflow-hidden">
+                        <img src="img/imcp.jpg" alt="Logo IMCP" class="max-w-full max-h-full object-contain">
+                    </div>
+                    
+                    <div>
+                        <h6 class="text-sm font-semibold text-white group-hover:text-blue-400 transition-colors">Socio Activo del IMCP</h6>
+                        <p class="text-xs text-slate-500 font-light">Instituto Mexicano de Contadores Públicos</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- MENÚ HAMBURGER ---
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.className = 'fa-solid fa-bars text-2xl';
+            } else {
+                menuIcon.className = 'fa-solid fa-xmark text-2xl';
+            }
+        });
+
+        // --- ANIMACIONES AL SCROLL (Intersection Observer API) ---
+        const revealElements = document.querySelectorAll('.reveal');
+        
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.15
+        });
+
+        revealElements.forEach(element => {
+            revealObserver.observe(element);
+        });
+    </script>
+</body>
+</html>

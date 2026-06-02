@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Guillermo González Garza y Asociados</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome para Iconos Modernos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="img/gggg.png">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+
+    <!-- TOP BAR (Información de contacto rápida) -->
+    <div class="bg-emerald-600 text-white text-xs sm:text-sm py-2 px-4 shadow-sm">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-4">
+                <a href="tel:8183714900" class="hover:text-emerald-100 transition-colors"><i class="fa-solid fa-phone mr-1.5"></i> (81) 8371-4900</a>
+                <a href="mailto:ggonzalez@gggcontadores.com" class="hover:text-emerald-100 transition-colors"><i class="fa-solid fa-envelope mr-1.5"></i> ggonzalez@gggcontadores.com</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN NAVBAR -->
+    <header class="bg-white sticky top-0 z-50 shadow-sm transition-all border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+            <!-- LOGO AREA -->
+            <a href="index.html" class="flex items-center gap-3 group transition-opacity hover:opacity-90">
+                <!-- Contenedor para el nuevo Logo en Imagen -->
+                <div class="w-12 h-12 rounded-xl flex items-center justify-center p-1 bg-white border border-slate-100 shadow-md shadow-slate-200/50 group-hover:scale-105 transition-transform overflow-hidden shrink-0">
+                    <img src="img/gggg.png" 
+                        alt="Logo GGG" 
+                        class="max-w-full max-h-full object-contain block">
+                </div>
+                
+                <!-- Textos Corporativos -->
+                <div>
+                    <h1 class="text-sm font-bold text-slate-900 leading-tight tracking-tight uppercase group-hover:text-blue-600 transition-colors">
+                        Guillermo González Garza y Asociados SC
+                    </h1>
+                    <p class="text-xs text-slate-500 font-medium">
+                        Contadores públicos y consultores patrimoniales
+                    </p>
+                </div>
+            </a>
+
+            <!-- DESKTOP NAV -->
+            <nav class="hidden lg:flex items-center gap-8">
+                <a href="index.html#inicio" class="text-slate-600 hover:text-blue-600 transition-colors font-medium text-sm tracking-wide">Inicio</a>
+                <a href="nosotros.html" class="text-slate-600 hover:text-blue-600 transition-colors font-medium text-sm tracking-wide">Quiénes Somos</a>
+                <a href="servicios.html" class="text-slate-600 hover:text-blue-600 transition-colors font-medium text-sm tracking-wide">Servicios</a>
+                <a href="experiencia.html" class="text-slate-600 hover:text-blue-600 transition-colors font-medium text-sm tracking-wide">Experiencia</a>
+                <a href="#" class="text-blue-600 font-semibold border-b-2 border-blue-600 pb-1 text-sm tracking-wide">Contacto</a>
+            </nav>
+
+            <!-- HAMBURGER BUTTON -->
+            <button id="menu-btn" class="lg:hidden p-2 text-slate-600 hover:text-slate-900 focus:outline-none" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars text-2xl" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <!-- MOBILE MENU -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 py-6 space-y-4 shadow-xl absolute w-full left-0 transition-all duration-300">
+            <a href="index.html#inicio" class="block text-slate-600 hover:text-blue-600 font-medium text-lg py-1">Inicio</a>
+            <a href="nosotros.html" class="block text-slate-600 hover:text-blue-600 font-medium text-lg py-1">Quiénes Somos</a>
+            <a href="servicios.html" class="block text-slate-600 hover:text-blue-600 font-medium text-lg py-1">Servicios</a>
+            <a href="experiencia.html" class="block text-slate-600 hover:text-blue-600 font-medium text-lg py-1">Experiencia</a>
+            <a href="#" class="block text-blue-600 font-semibold text-lg py-1">Contacto</a>
+        </div>
+    </header>
+
+    <!-- PÁGINA INTERNA HEADER (Imagen de fondo ejecutiva: image_bc2652.jpg) -->
+    <!-- <section class="relative py-24 bg-slate-900 overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-20 bg-cover bg-center mix-blend-overlay" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1920');"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-slate-950/40 to-slate-950/80 z-10"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center z-20 space-y-2">
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">Atención y Consulta Ejecutiva</h2>
+            <p class="text-blue-400 text-sm sm:text-base font-medium tracking-widest uppercase">Estamos a su disposición para resolver cualquier duda o requerimiento patrimonial</p>
+        </div>
+    </section> -->
+
+    <!-- CUERPO PRINCIPAL DE CONTACTO (Sustituye a image_bc2652.jpg/image_12.png) -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- 1. EL FORMULARIO DE CONTACTO PREMIUM (Izquierda) -->
+                <div class="lg:col-span-7 bg-slate-50 border border-slate-100 p-8 sm:p-10 rounded-3xl shadow-sm space-y-6">
+                    <div class="space-y-2">
+                        <span class="text-blue-600 font-bold text-sm tracking-widest uppercase">Escríbanos directamente</span>
+                        <h3 class="text-3xl font-extrabold text-slate-950 tracking-tight">Formulario de Consulta</h3>
+                        <p class="text-sm text-slate-600 font-light leading-relaxed">
+                            ¿Tiene alguna pregunta? Por favor llene este formulario con sus datos básicos y un breve mensaje, y uno de nuestros asesores especializados le contactará en breve.
+                        </p>
+                    </div>
+                    
+                    <form id="contact-page-form" class="space-y-5">
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div class="space-y-1.5">
+                                <label class="text-xs font-semibold text-slate-700 tracking-wide uppercase">Nombre Completo</label>
+                                <input type="text" name="nombre" required class="w-full px-4 py-3 bg-white border border-slate-200 rounded-xl focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/10 transition-all text-sm">
+                            </div>
+                            <div class="space-y-1.5">
+                                <label class="text-xs font-semibold text-slate-700 tracking-wide uppercase">Correo Electrónico</label>
+                                <input type="email" name="correo" required class="w-full px-4 py-3 bg-white border border-slate-200 rounded-xl focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/10 transition-all text-sm">
+                            </div>
+                        </div>
+                        <div class="space-y-1.5">
+                            <label class="text-xs font-semibold text-slate-700 tracking-wide uppercase">Teléfono de Contacto (Opcional)</label>
+                            <input type="tel" name="telefono" class="w-full px-4 py-3 bg-white border border-slate-200 rounded-xl focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/10 transition-all text-sm">
+                        </div>
+                        <div class="space-y-1.5">
+                            <label class="text-xs font-semibold text-slate-700 tracking-wide uppercase">Mensaje o Requerimiento</label>
+                            <textarea name="mensaje" rows="6" required class="w-full px-4 py-3 bg-white border border-slate-200 rounded-xl focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/10 transition-all text-sm"></textarea>
+                        </div>
+                        <div class="pt-2">
+                            <button type="submit" class="w-full py-4 bg-emerald-500 text-white font-semibold rounded-xl shadow-lg shadow-emerald-500/20 hover:bg-emerald-600 transition-all flex items-center justify-center gap-2">
+                                <span>Enviar Datos de Consulta</span> <i class="fa-solid fa-paper-plane text-xs text-emerald-100"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- 2. DATOS DE CONTACTO E IMAGEN EJECUTIVA (Derecha: image_12.png) -->
+                <div class="lg:col-span-5 space-y-10 sticky top-28 z-30">
+                    <div class="space-y-6">
+                        <div class="bg-white border border-slate-200 p-6 rounded-2xl flex gap-4 items-start shadow-sm">
+                            <div class="w-10 h-10 bg-emerald-50 rounded-xl flex items-center justify-center text-emerald-600 text-lg border border-emerald-100"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4 class="text-xs font-bold uppercase text-slate-400 tracking-wider">Dirección</h4>
+                                <p class="text-sm font-medium text-slate-900 leading-relaxed">Damian Carmona # 107, Colonia Leones<br>64390 Monterrey, Nuevo León, México</p><br>
+                                <p class="text-sm font-medium text-slate-900 leading-relaxed">Calle Hidalgo No. 813 Ote<br>62480, Cadereyta Jiménez, Nuevo León, México</p>
+                            </div>
+                        </div>
+                        <div class="bg-white border border-slate-200 p-6 rounded-2xl flex gap-4 items-start shadow-sm">
+                            <div class="w-10 h-10 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 text-lg border border-blue-100"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h4 class="text-xs font-bold uppercase text-slate-400 tracking-wider">Teléfono</h4>
+                                <a href="tel:8183714900" class="text-sm font-medium text-slate-900 hover:text-blue-600 transition-colors leading-relaxed">+52 (81) 8371-4900</a>
+                            </div>
+                        </div>
+                        <div class="bg-white border border-slate-200 p-6 rounded-2xl flex gap-4 items-start shadow-sm">
+                            <div class="w-10 h-10 bg-purple-50 rounded-xl flex items-center justify-center text-purple-600 text-lg border border-purple-100"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4 class="text-xs font-bold uppercase text-slate-400 tracking-wider">Correos Electrónicos</h4>
+                                <div class="space-y-1.5 pt-1 text-sm font-medium text-slate-900">
+                                    <a href="mailto:ggonzalez@gggcontadores.com" class="block hover:text-blue-600 transition-colors">ggonzalez@gggcontadores.com</a>
+                                    <a href="mailto:rgonzalez@gggcontadores.com" class="block hover:text-blue-600 transition-colors">rgonzalez@gggcontadores.com</a>
+                                    <a href="mailto:eboone@gggcontadores.com" class="block hover:text-blue-600 transition-colors">eboone@gggcontadores.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAPA GIGANTE (image_bc2652.jpg/image_12.png) -->
+    <section id="mapa" class="h-[75vh] md:h-[60vh] border-t border-slate-100 relative">
+        <!-- Reemplaza este iframe con tu código de inserción real de Google Maps -->
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3595.698332152862!2d-100.3477147!3d25.6813137!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8662bdd35e5d1e43%3A0xc39130773d3d7890!2sDamian%20Carmona%20107%2C%20Leones%2C%2064390%20Monterrey%2C%20N.L.%2C%20Mexico!5e0!3m2!1sen!2sus!4v1714000000000!5m2!1sen!2sus" class="absolute inset-0 w-full h-full border-0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <!-- FOOTER (`image_c71de4.jpg`) -->
+    <footer class="bg-slate-950 text-slate-400 py-16 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-10 items-start">
+            <div class="space-y-4">
+                <h5 class="text-white font-bold text-sm tracking-wider uppercase">Acerca de GGG Contadores Públicos</h5>
+                <p class="text-sm font-light leading-relaxed text-slate-400">
+                    Guillermo González Garza y Asociados SC es una firma de Contadores Públicos y Consultores Patrimoniales orientada a brindar certeza jurídica y fiscal.
+                </p>
+            </div>
+            <div class="space-y-4">
+                <h5 class="text-white font-bold text-sm tracking-wider uppercase">Información de Contacto</h5>
+                <p class="text-sm font-light leading-relaxed">
+                    <i class="fa-solid fa-location-dot mr-2 text-emerald-500"></i> Damian Carmona # 107, Colonia Leones<br>
+                    <span class="pl-5">64390 Monterrey, Nuevo León, México</span><br><br>
+                    
+                    <i class="fa-solid fa-location-dot mr-2 text-emerald-500"></i> Calle Hidalgo No. 813 Ote<br>
+                    <span class="pl-5">62480, Cadereyta Jiménez, Nuevo León, México</span>
+                </p>
+                <p class="text-sm font-light">
+                    <i class="fa-solid fa-phone mr-2 text-emerald-500"></i> Teléfono: +52 (81) 8371-4900
+                </p>
+                
+                <p class="text-sm font-light">
+                    <a href="mailto:ggonzalez@gggcontadores.com" target="_blank"><i class="fa-solid fa-envelope mr-2 text-emerald-500"></i> ggonzalez@gggcontadores.com</a>
+                </p>
+                
+            </div>
+            <div class="space-y-4">
+                <h5 class="text-white font-bold text-sm tracking-wider uppercase">Socio Activo del IMCP</h5>
+                
+                <a href="https://imcp.org.mx/" target="_blank" class="flex items-center gap-4 bg-slate-900/60 p-4 border border-slate-800/80 rounded-xl hover:border-slate-700 hover:bg-slate-900 transition-all group">
+                    
+                    <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center p-1.5 shrink-0 group-hover:scale-105 transition-transform overflow-hidden">
+                        <img src="img/imcp.jpg" alt="Logo IMCP" class="max-w-full max-h-full object-contain">
+                    </div>
+                    
+                    <div>
+                        <h6 class="text-sm font-semibold text-white group-hover:text-blue-400 transition-colors">Socio Activo del IMCP</h6>
+                        <p class="text-xs text-slate-500 font-light">Instituto Mexicano de Contadores Públicos</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LÓGICA DE INTERFAZ -->
+    <script>
+        // --- MENÚ HAMBURGER ---
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.className = 'fa-solid fa-bars text-2xl';
+            } else {
+                menuIcon.className = 'fa-solid fa-xmark text-2xl';
+            }
+        });
+
+        // --- MANEJO DEL FORMULARIO DE CONTACTO ---
+        document.getElementById('contact-page-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            
+            // Reemplaza 'enviar.php' con tu endpoint real de backend
+            fetch('enviar.php', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => {
+                if (response.ok) {
+                    alert('¡Gracias! Su mensaje ha sido enviado correctamente. Un consultor se pondrá en contacto en breve.');
+                    this.reset();
+                } else {
+                    alert('Hubo un detalle al enviar su formulario. Por favor intente de nuevo o contáctenos por teléfono.');
+                }
+            })
+            .catch(error => {
+                alert('Hubo un error de red. Por favor intente de nuevo más tarde.');
+            });
+        });
+    </script>
+</body>
+</html>
